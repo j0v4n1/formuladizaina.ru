@@ -11,4 +11,4 @@
 4. Webpack
 5. PHP
 
-Страница в интернете: https://formuladizaina.ru/
+Страница в интернете: [https://formuladizaina.ru/](https://j0v4n1.github.io/formuladizaina.ru/)
